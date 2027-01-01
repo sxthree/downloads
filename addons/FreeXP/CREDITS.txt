@@ -1,0 +1,25 @@
+FreeXP 0.3.0 - credits and route sources
+
+Route data (Routes_Horde.lua, Routes_Alliance.lua)
+--------------------------------------------------
+Converted from the Hearthbound addon's WoW Forever 1-60 route data:
+  GuideData.lua (Horde) and GuideDataAlliance.lua (Alliance)
+  https://github.com/Hearthbound-WoW/hearthbound  (version 0.20.1, commit 12eccee9ae011b3f67b444bda845cebac1f30536)
+  License: GNU General Public License v3.0 (see LICENSE.txt)
+
+Hearthbound's route is itself adapted from:
+  github.com/fitzforge/polestar v0.5.1 (guides/forever), GPL-3.0-only.
+
+Quest IDs in that data are QuestieDB's; NPC/object coordinates were filled in from QuestieDB
+(Questie project, GPL-3.0).
+
+Changes made for FreeXP: the guide was split into level-bracket routes with faction and race
+tags, step text was rewritten into short "Accept / Do / Turn in / Go to" lines, AreaTable zone
+IDs were mapped to uiMapIDs for the built-in waypoint pin, and class/race/quest conditions were
+carried over. The converter is tools/convert_hearthbound.py.
+
+Because the route data is GPL-3.0, FreeXP as distributed with these routes is under GPL-3.0.
+
+Other free sources looked at but not used: Guidelime_Zarant (GPL-3.0, Horde route is
+Orc/Troll hunter only at the start), Thacen Undead guide (GPL-3.0, Undead only),
+Guidelime_Sniffle / classicwow.live conversion (no license stated).

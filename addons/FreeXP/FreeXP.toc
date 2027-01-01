@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: FreeXP
+## Notes: Free leveling route helper for WoW Forever. Horde and Alliance 1-60 routes, class dropdown, step window, waypoints, XP/hr.
+## Author: Game Dev crew
+## Version: 0.3.0
+## SavedVariables: FreeXPDB
+## SavedVariablesPerCharacter: FreeXPCharDB
+
+Routes.lua
+Routes_Horde.lua
+Routes_Alliance.lua
+FreeXP.lua
